@@ -41,3 +41,7 @@ Cómo `encargado de logística`, cuando `estoy observando la ubicación de todos
 ## HU011:  
 
 Cómo `administrador`, cuando `un usuario accede a información sensible`, dado que `el sistema está en operación normal y maneja datos confidenciales` quiero `que se realice una autenticación multifactor para todos los usuarios administrativos y comerciales` para `mantener la información protegida y segura`. Esto debe suceder `para todos los usuarios administrativos y comerciales`.
+
+## HU012:  
+
+Cómo `equipo de logística`, cuando `quiero realizar la búsqueda de un producto`, dado que `el sistema está en operación normal` quiero `encontrar la información de dicho producto` para `ver el inventario disponible`. Esto debe suceder `en menos de 1 segundo`.
