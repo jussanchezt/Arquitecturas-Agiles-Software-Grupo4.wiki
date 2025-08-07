@@ -44,4 +44,4 @@ Cómo `administrador`, cuando `un usuario accede a información sensible`, dado 
 
 ## HU012:  
 
-Cómo `equipo de logística`, cuando `quiero realizar la búsqueda de un producto`, dado que `el sistema está en operación normal` quiero `encontrar la información de dicho producto` para `ver el inventario disponible`. Esto debe suceder `en menos de 1 segundo`.
+Cómo `equipo de logística`, cuando `quiero realizar la búsqueda de un producto`, dado que `el sistema está en operación normal` quiero `encontrar la información de dicho producto` para `ver el inventario disponible`. Esto debe suceder `en menos de 1 segundo`. 
