@@ -4,5 +4,5 @@
 - David Armando Rodríguez Varón
 - Juan Sebastian Sánchez Tabares
 
-## [Historias de usuario](Historias-de-Usuario)
+## [Historias de usuario de arquitectura (click aquí)](Historias-de-Usuario)
 
